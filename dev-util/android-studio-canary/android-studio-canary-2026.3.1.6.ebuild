@@ -29,7 +29,7 @@ QA_PREBUILT="
 	opt/${PN}/plugins/android-ndk/resources/lldb/lib64/*
 	opt/${PN}/plugins/cidr-clangd/bin/clang/linux/x64/bin/*
 	opt/${PN}/plugins/design-tools/resources/layoutlib/data/linux/lib64/*
-	opt/${PN}/plugins/gemini/resources/llamacpp/*
+	opt/${PN}/plugins/aiplugin/resources/llamacpp/*
 	opt/${PN}/plugins/jna-plugin/lib/jna/amd64/*
 	opt/${PN}/plugins/platform-compose-plugin/lib/skiko-awt-runtime-all/*
 	opt/${PN}/plugins/platform-vcs-plugin/lib/native/linux-x86_64/*
@@ -44,7 +44,7 @@ HOMEPAGE="https://developer.android.com/studio/preview/index.html"
 
 PROG="android-studio"
 
-SRC_URI="https://edgedl.me.gvt1.com/android/studio/ide-zips/${PV}/${PROG}-stingray1-canary5-linux.tar.gz"
+SRC_URI="https://edgedl.me.gvt1.com/android/studio/ide-zips/${PV}/${PROG}-stingray1-canary6-linux.tar.gz"
 
 S=${WORKDIR}/${PROG}
 
@@ -131,7 +131,7 @@ src_install() {
 	fperms -R 755 "${dir}"/plugins/android-ndk/resources/lldb/{android,bin,shared}
 	fperms 755 "${macholib}"/{fetch_macholib,fetch_macholib.bat}
 	fperms 755 "${dir}"/plugins/cidr-clangd/bin/clang/linux/x64/bin/clangd
-	fperms -R 755 "${dir}"/plugins/gemini/resources/llamacpp
+	fperms -R 755 "${dir}"/plugins/aiplugin/resources/llamacpp
 
 	newicon "bin/studio.png" "${PN}.png"
 
